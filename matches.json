@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T17:47:29.471Z",
+  "scrapedAt": "2026-12-01T08:07:17.753Z",
   "source": "https://h43lund.web.sportadmin.se/match/?ID=331249",
   "matchCount": 502,
   "hasMatches": true,
@@ -700,8 +700,8 @@
       "home": "Staffanstorp HK",
       "away": "H43 Lund",
       "score": "",
-      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/9961_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/9961_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
@@ -884,7 +884,7 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/9961_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -1056,20 +1056,6 @@
       "status": "upcoming"
     },
     {
-      "team": "P12",
-      "hall": "Information kommer senare",
-      "time": "23:56",
-      "date": "tor 24",
-      "month": "DECEMBER 2026",
-      "home": "H43 Lund HF 1",
-      "away": "IFK Ystad HK 1",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26300_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "Herrar A",
       "hall": "Expandia Arena A",
       "time": "16:00",
@@ -1109,6 +1095,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "P12",
+      "hall": "Information kommer senare",
+      "time": "01:00",
+      "date": "tor 31",
+      "month": "DECEMBER 2026",
+      "home": "H43 Lund HF 1",
+      "away": "IFK Ystad HK 1",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26300_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -1344,8 +1344,8 @@
       "home": "HK Vinslöv",
       "away": "HK Blå 85 Lund",
       "score": "",
-      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/32408_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/32408_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
