@@ -1,207 +1,67 @@
-import axios from "axios";
-import * as cheerio from "cheerio";
-import fs from "fs";
+import axios from 'axios';
+import { writeFile, rename, rm } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { parseCalendar, parseActivityDetails } from './calendar-parser.js';
 
-const BASE_URL = "https://h43lund.web.sportadmin.se/kalender/ajaxKalender.asp";
-const CALENDAR_ID = 331251;
+const BASE = 'https://h43lund.web.sportadmin.se/kalender/';
 
-// Swedish month names
-const MONTH_NAMES = [
-  "Januari","Februari","Mars","April","Maj","Juni",
-  "Juli","Augusti","September","Oktober","November","December"
-];
-
-function getCurrentMonth() {
-  const now = new Date();
-  return {
-    month: now.getMonth() + 1,
-    year: now.getFullYear(),
-    monthName: MONTH_NAMES[now.getMonth()]
-  };
+export function currentMonth(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Europe/Stockholm', year: 'numeric', month: 'numeric'
+  }).formatToParts(now);
+  return Object.fromEntries(parts.filter(p => p.type === 'year' || p.type === 'month')
+    .map(p => [p.type, Number(p.value)]));
 }
 
-function parseTime(timeText) {
-  if (!timeText) return { startTime: "", endTime: "" };
-
-  let clean = timeText.replace(/\s+/g, " ").trim();
-  clean = clean.replace("Flera dagar", "").trim();
-
-  const match = clean.match(/\d{2}:\d{2}(\s*-\s*\d{2}:\d{2})?/);
-  if (!match) return { startTime: "", endTime: "" };
-
-  const value = match[0];
-
-  if (value.includes("-")) {
-    const [start, end] = value.split("-");
-    return {
-      startTime: start.trim(),
-      endTime: end.trim()
-    };
-  }
-
-  return { startTime: value.trim(), endTime: "" };
-}
-
-function parseTitle(title) {
-  if (!title) return { opponent: "", location: "", title: "" };
-
-  const parts = title.split(",");
-  return {
-    opponent: parts[0]?.trim() || "",
-    location: parts[1]?.trim() || "",
-    title: ""
-  };
-}
-
-function getType(row) {
-  if (row.find(".calBox1").length) return "Träning";
-  if (row.find(".calBox2").length) return "Match";
-  if (row.find(".calBox3").length) return "Övrigt";
-  return "";
-}
-
-/* 🔥 FINAL FIX: AID-based popup matching */
-function extractExtraInfoByAID($, eventAID) {
-  let meetingTime = "";
-  let info = "";
-
-  if (!eventAID) return { meetingTime, info };
-
-  // 🔥 Find popup that contains SAME AID
-  const popup = $("div.calAkt1").filter((_, el) => {
-    const html = $(el).html() || "";
-    return html.includes(`AID=${eventAID}`);
-  }).first();
-
-  if (!popup.length) return { meetingTime, info };
-
-  let html = popup.html() || "";
-
-// convert <br> to line breaks BEFORE stripping tags
-html = html.replace(/<br\s*\/?>/gi, "\n");
-
-// remove HTML tags
-let text = html.replace(/<[^>]+>/g, "");
-
-// normalize spacing
-text = text
-  .replace(/\n{3,}/g, "\n\n")
-  .replace(/[ \t]+/g, " ")
-  .trim();
-
-  const m = text.match(/Samling[: ]+(\d{1,2}:\d{2})/);
-  if (m) meetingTime = m[1];
-
-  info = text
-    .replace(/Samling[: ]+\d{1,2}:\d{2}/i, "")
-    .replace(/\n{2,}/g, "\n")
-    .trim();
-
-  return { meetingTime, info };
-}
-
-async function fetchMonth(month, year, monthName) {
-  const url = `${BASE_URL}?ID=${CALENDAR_ID}&manad=${month}&ar=${year}`;
-  console.log("Fetching:", url);
-
-  const { data } = await axios.get(url, { responseType: "arraybuffer" });
-  const html = Buffer.from(data).toString("latin1");
-
-  // 🔍 Debug save
-  fs.writeFileSync("debug.html", html, "utf-8");
-
-  const $ = cheerio.load(html);
-
-  const events = [];
-
-  let currentDate = "";
-  let currentDay = "";
-
-  $("table.mCal tr").each((_, el) => {
-    const row = $(el);
-
-    const dateCell = row.find("b").first().text().trim();
-    const dayCell = row.find("font").first().text().trim();
-
-    if (dateCell && /^\d{1,2}$/.test(dateCell)) {
-      currentDate = dateCell;
-      currentDay = dayCell;
+// Fetch and validate the entire month before touching the published array.
+export async function synchronizeCalendar(fetchPage, destination = 'calendar.json', period = currentMonth()) {
+  const url = new URL(BASE);
+  url.searchParams.set('ar', period.year);
+  url.searchParams.set('manad', period.month);
+  const html = await fetchPage(url.href);
+  const events = parseCalendar(html, period);
+  const urls = [...new Set(events.map(e => e.sourceUrl))];
+  const details = new Map();
+  let next = 0;
+  // Bound requests to SportAdmin; repeated multi-day activities share one detail fetch.
+  await Promise.all(Array.from({ length: Math.min(4, urls.length) }, async () => {
+    while (next < urls.length) {
+      const sourceUrl = urls[next++];
+      try {
+        details.set(sourceUrl, parseActivityDetails(await fetchPage(sourceUrl)));
+      } catch (error) {
+        throw new Error(`Activity ${sourceUrl}: ${error.message}`);
+      }
     }
-
-    const timeText = row.find("span").text().trim();
-    const team = row.find("a").first().text().trim();
-    const kalLink = row.find("a.kal").first();
-
-    const rawTitle = kalLink.text().trim();
-    const href = kalLink.attr("href") || "";
-
-    if (!team || !rawTitle) return;
-
-    // 🔥 Extract AID
-    const aidMatch = href.match(/AID=(\d+)/);
-    const eventAID = aidMatch ? aidMatch[1] : null;
-
-    const { startTime, endTime } = parseTime(timeText);
-    const { opponent, location, title } = parseTitle(rawTitle);
-
-    const isHome = /hemma/i.test(opponent);
-    const isAway = /borta/i.test(opponent);
-
-    let cleanOpponent = opponent
-      .replace(/\s+(hemma|borta)$/i, "")
-      .trim();
-
-    if (/träning/i.test(cleanOpponent)) {
-      cleanOpponent = "";
-    }
-
-    const type = getType(row);
-
-    // 🔥 NEW: AID-based extraction (no more row bugs)
-    const { meetingTime, info } = extractExtraInfoByAID($, eventAID);
-
-    events.push({
-      date: `${currentDay} ${currentDate}`,
-      month: monthName,
-      startTime,
-      endTime,
-      team,
-      location,
-      type,
-      title,
-      opponent: cleanOpponent,
-      homeAway: isHome ? "hemma" : isAway ? "borta" : "",
-      meetingTime,
-      info
-    });
+  }));
+  const output = events.map(event => {
+    const detail = details.get(event.sourceUrl);
+    if (detail.team !== event.team) throw new Error('Activity section does not match calendar entry');
+    return { ...event, ...detail };
   });
-
-  return events;
+  const temporary = `${destination}.${process.pid}.tmp`;
+  try {
+    await writeFile(temporary, JSON.stringify(output, null, 2), 'utf8');
+    await rename(temporary, destination);
+  } finally {
+    await rm(temporary, { force: true });
+  }
+  return output;
 }
 
-(async () => {
-  try {
-    const { month, year, monthName } = getCurrentMonth();
+async function fetchPage(url) {
+  const response = await axios.get(url, {
+    responseType: 'arraybuffer', timeout: 30000,
+    headers: { Accept: 'text/html' }
+  });
+  return Buffer.from(response.data).toString('utf8');
+}
 
-    const events = await fetchMonth(month, year, monthName);
-
-    const seen = new Set();
-    const unique = events.filter(e => {
-      const key = `${e.date}-${e.startTime}-${e.team}-${e.opponent}-${e.location}`;
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    });
-
-    fs.writeFileSync(
-      "calendar.json",
-      JSON.stringify(unique, null, 2),
-      "utf-8"
-    );
-
-    console.log("✅ Done. Events:", unique.length);
-
-  } catch (err) {
-    console.error(err);
-  }
-})();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  synchronizeCalendar(fetchPage).then(events => {
+    console.log(`Saved ${events.length} validated calendar events`);
+  }).catch(error => {
+    console.error(`Calendar synchronization failed; previous calendar.json retained: ${error.message}`);
+    process.exitCode = 1;
+  });
+}
