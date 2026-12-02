@@ -5,7 +5,7 @@
   "scripts": {
     "scrape:matches": "node scrape.js",
     "scrape:calendar": "node calender-scraper.js",
-    "test": "node --test match-parser.test.js"
+    "test": "node --test match-parser.test.js calendar-parser.test.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

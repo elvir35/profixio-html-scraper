@@ -11,6 +11,7 @@ permissions:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repo
@@ -24,22 +25,22 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Test parsers and safe replacement
+        run: npm test
+
       - name: Run calendar scraper
         run: npm run scrape:calendar
 
-      # 🔍 Debug: verify files exist
-      - name: List files
-        run: ls -la
-
-      - name: Commit and push calendar + debug HTML
+      - name: Commit and push calendar
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
       
           git add calendar.json
-          git add debug.html
-      
-          # Always commit (even if no changes)
-          git commit -m "🤖 Update calendar data + debug HTML" --allow-empty
+          if git diff --cached --quiet; then
+            echo "Calendar unchanged"
+            exit 0
+          fi
+          git commit -m "🤖 Update calendar data"
       
           git push
