@@ -1818,7 +1818,7 @@
     "opponent": "",
     "homeAway": "",
     "meetingTime": "17:25, Arenan, rum Stafetten (vån 2)",
-    "info": "",
+    "info": "Kallelse till spelarmöte nu på torsdag den 10 december kl, 17.30 i Arenan (rum Stafetten, våning 2). Vi pratar värdegrund, vad som gäller i laget och del del annat. Och så har vi lite julavslutning och käkar pizza tillsammans (som lagkassan står för). Vi är klara ca. 18.30.\nSvara senast torsdag morgon den 10 december så vi vet hur många pizzor vi ska köpa. Om ev allergier föreligger, skriv det som kommentar i kallelsen.\nMvh/ Tränarna",
     "eventId": "16817412",
     "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=378653&AID=16817412",
     "sourceType": "Övrigt"
@@ -3551,25 +3551,6 @@
     "eventId": "15149159",
     "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=94437&AID=15149159",
     "sourceType": "Träning"
-  },
-  {
-    "date": "lör 19",
-    "month": "December",
-    "year": 2026,
-    "isoDate": "2026-12-19",
-    "startTime": "11:00",
-    "endTime": "13:00",
-    "team": "F19 / Damer J",
-    "location": "Söderslättshallen A",
-    "type": "Match",
-    "title": "",
-    "opponent": "Stavsten HK U",
-    "homeAway": "borta",
-    "meetingTime": "10:00",
-    "info": "",
-    "eventId": "16147936",
-    "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=192773&AID=16147936",
-    "sourceType": "Match"
   },
   {
     "date": "lör 19",
