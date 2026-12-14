@@ -66,7 +66,7 @@ export function parseActivityDetails(html) {
   });
   const team = clean(root.find('.sa-activity-detail__section').text());
   const sourceType = root.find('.sa-activity-detail__matchup').length ? 'Match' : meta.get('Typ');
-  const type = sourceType === 'Flerdagsaktivitet' ? 'Övrigt' : sourceType;
+  const type = ['Flerdagsaktivitet', 'Möte'].includes(sourceType) ? 'Övrigt' : sourceType;
   if (!team || !meta.get('När') || !['Träning', 'Match', 'Övrigt'].includes(type)) {
     throw new Error('Incomplete activity details or unknown activity type');
   }

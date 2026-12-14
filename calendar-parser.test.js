@@ -58,6 +58,12 @@ test('details use authoritative types and preserve meeting location and descript
   assert.equal(multiDay.sourceType, 'Flerdagsaktivitet');
 });
 
+test('SportAdmin meetings retain their source type and use the public Övrigt category', () => {
+  const meeting = parseActivityDetails(detail({ type: 'M&#xF6;te' }));
+  assert.equal(meeting.type, 'Övrigt');
+  assert.equal(meeting.sourceType, 'Möte');
+});
+
 test('unknown layouts, stale months, empty calendars and malformed records are rejected', () => {
   for (const html of ['<html>Unavailable</html>', page('', 'november 2026'), page(''), page(group(event(), 32)), page(group(event({ time: '25:00' })))]) {
     assert.throws(() => parseCalendar(html, period));
