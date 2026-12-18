@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-18T03:13:20.214Z",
+  "scrapedAt": "2026-12-18T11:46:04.256Z",
   "source": "https://h43lund.web.sportadmin.se/match/?ID=331249",
   "matchCount": 525,
   "hasMatches": true,
@@ -686,8 +686,8 @@
       "home": "HK Vinslöv",
       "away": "HK Blå 85 Lund",
       "score": "",
-      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/32408_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/32408_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
