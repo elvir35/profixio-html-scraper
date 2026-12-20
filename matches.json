@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-20T02:51:27.524Z",
+  "scrapedAt": "2026-12-20T11:23:18.273Z",
   "source": "https://h43lund.web.sportadmin.se/match/?ID=331249",
   "matchCount": 525,
   "hasMatches": true,
@@ -3782,7 +3782,7 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/8288_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
       "status": "played"
     },
     {
