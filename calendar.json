@@ -3819,25 +3819,6 @@
     "sourceType": "Träning"
   },
   {
-    "date": "mån 21",
-    "month": "December",
-    "year": 2026,
-    "isoDate": "2026-12-21",
-    "startTime": "20:30",
-    "endTime": "22:00",
-    "team": "DAMER A",
-    "location": "Arenan A",
-    "type": "Träning",
-    "title": "Träning",
-    "opponent": "",
-    "homeAway": "",
-    "meetingTime": "20:30",
-    "info": "",
-    "eventId": "14985032",
-    "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=94455&AID=14985032",
-    "sourceType": "Träning"
-  },
-  {
     "date": "tis 22",
     "month": "December",
     "year": 2026,
@@ -3873,25 +3854,6 @@
     "info": "Ingen föranmälan behövs.\nVi börjar träningen utomhus med fys. Kom ombytta och klara för fys 18:00, kläder efter väder. 18:30 påbörjar vi träningen i hallen.\nTa med träningskläder, skor ute och inne, vattenflaska och boll (storlek 2, klister).",
     "eventId": "15150990",
     "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=224845&AID=15150990",
-    "sourceType": "Träning"
-  },
-  {
-    "date": "tis 22",
-    "month": "December",
-    "year": 2026,
-    "isoDate": "2026-12-22",
-    "startTime": "19:00",
-    "endTime": "20:30",
-    "team": "DAMER A",
-    "location": "Arenan B",
-    "type": "Träning",
-    "title": "Träning",
-    "opponent": "",
-    "homeAway": "",
-    "meetingTime": "19:00",
-    "info": "Hall 17.30 - Löpning 19.00",
-    "eventId": "14984863",
-    "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=94455&AID=14984863",
     "sourceType": "Träning"
   },
   {
