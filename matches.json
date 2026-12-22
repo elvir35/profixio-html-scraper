@@ -1,24 +1,10 @@
 {
-  "scrapedAt": "2026-12-21T23:54:53.522Z",
+  "scrapedAt": "2026-12-22T04:52:21.147Z",
   "source": "https://h43lund.web.sportadmin.se/match/?ID=331249",
   "matchCount": 526,
   "hasMatches": true,
   "message": "Matches retrieved successfully",
   "matches": [
-    {
-      "team": "HK BLÅ Herr",
-      "hall": "Brinova Arena Karlskrona, A-Hallen A2",
-      "time": "13:00",
-      "date": "lör 19",
-      "month": "DECEMBER 2026",
-      "home": "IFK Karlskrona U",
-      "away": "HK Blå 85 Lund",
-      "score": "30 - 34",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26316_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26316_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
     {
       "team": "Flickor 19/Damer J",
       "hall": "Sparbanken Skåne Arena B",
@@ -297,7 +283,7 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26102_1006_S.webp",
-      "status": "upcoming"
+      "status": "played"
     },
     {
       "team": "F11",
@@ -566,20 +552,6 @@
       "status": "upcoming"
     },
     {
-      "team": "F15",
-      "hall": "Gunnesbohallen",
-      "time": "12:30",
-      "date": "lör 16",
-      "month": "JANUARI 2027",
-      "home": "H43 Lund HF",
-      "away": "Åhus HB F14",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "P11",
       "hall": "Vipeholmshallen",
       "time": "12:30",
@@ -591,6 +563,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26172_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "F15",
+      "hall": "Gunnesbohallen",
+      "time": "12:30",
+      "date": "lör 16",
+      "month": "JANUARI 2027",
+      "home": "H43 Lund HF",
+      "away": "Åhus HB F14",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -720,20 +706,6 @@
       "status": "upcoming"
     },
     {
-      "team": "P12",
-      "hall": "Eslövshallen B",
-      "time": "14:30",
-      "date": "sön 17",
-      "month": "JANUARI 2027",
-      "home": "Eslövs HK 2",
-      "away": "H43 Lund HF 2",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "F11",
       "hall": "Idrottens Hus Helsingborg",
       "time": "14:30",
@@ -744,6 +716,20 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26230_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26230_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "P12",
+      "hall": "Eslövshallen B",
+      "time": "14:30",
+      "date": "sön 17",
+      "month": "JANUARI 2027",
+      "home": "Eslövs HK 2",
+      "away": "H43 Lund HF 2",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
@@ -1084,20 +1070,6 @@
       "status": "upcoming"
     },
     {
-      "team": "Flickor 19/Damer J",
-      "hall": "Halmstad Arena A1",
-      "time": "13:30",
-      "date": "sön 24",
-      "month": "JANUARI 2027",
-      "home": "HK Drott Halmstad",
-      "away": "H43 Lund HF 2",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/25970_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25970_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "P12",
       "hall": "Sånnahallen C",
       "time": "13:30",
@@ -1108,6 +1080,20 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "Flickor 19/Damer J",
+      "hall": "Halmstad Arena A1",
+      "time": "13:30",
+      "date": "sön 24",
+      "month": "JANUARI 2027",
+      "home": "HK Drott Halmstad",
+      "away": "H43 Lund HF 2",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/25970_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25970_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
@@ -1238,20 +1224,6 @@
       "status": "upcoming"
     },
     {
-      "team": "P10",
-      "hall": "Vipeholmshallen",
-      "time": "12:30",
-      "date": "lör 30",
-      "month": "JANUARI 2027",
-      "home": "H43 Lund HF 1",
-      "away": "HK Ankaret 1",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26464_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "F10",
       "hall": "Sånnahallen B",
       "time": "12:30",
@@ -1263,6 +1235,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "P10",
+      "hall": "Vipeholmshallen",
+      "time": "12:30",
+      "date": "lör 30",
+      "month": "JANUARI 2027",
+      "home": "H43 Lund HF 1",
+      "away": "HK Ankaret 1",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26464_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -1476,20 +1462,6 @@
       "status": "upcoming"
     },
     {
-      "team": "HK BLÅ Dam",
-      "hall": "Sparbanken Skåne Arena A",
-      "time": "19:30",
-      "date": "fre 5",
-      "month": "FEBRUARI 2027",
-      "home": "HK Blå 85 Lund",
-      "away": "LUGI HF U B",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26102_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "HK BLÅ Herr",
       "hall": "Österlenhallen, Tomelilla",
       "time": "19:30",
@@ -1501,6 +1473,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/25941_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25941_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "HK BLÅ Dam",
+      "hall": "Sparbanken Skåne Arena A",
+      "time": "19:30",
+      "date": "fre 5",
+      "month": "FEBRUARI 2027",
+      "home": "HK Blå 85 Lund",
+      "away": "LUGI HF U B",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26102_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -2008,20 +1994,6 @@
       "status": "upcoming"
     },
     {
-      "team": "Pojkar 19/Herrar J",
-      "hall": "Sparbanken Skåne Arena B",
-      "time": "12:30",
-      "date": "sön 14",
-      "month": "FEBRUARI 2027",
-      "home": "H43 Lund HF 1",
-      "away": "Ystads IF HF 1",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26048_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "Damer A",
       "hall": "Halmstad Arena A1",
       "time": "12:30",
@@ -2033,6 +2005,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26171_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26171_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "Pojkar 19/Herrar J",
+      "hall": "Sparbanken Skåne Arena B",
+      "time": "12:30",
+      "date": "sön 14",
+      "month": "FEBRUARI 2027",
+      "home": "H43 Lund HF 1",
+      "away": "Ystads IF HF 1",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26048_1006_S.webp",
       "status": "upcoming"
     },
     {
@@ -3184,20 +3170,6 @@
       "status": "upcoming"
     },
     {
-      "team": "P9",
-      "hall": "Hjärups Idrottshall, Hjärup",
-      "time": "14:00",
-      "date": "lör 20",
-      "month": "MARS 2027",
-      "home": "Kortplan Staffanstorp",
-      "away": "H43 Lund",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "upcoming"
-    },
-    {
       "team": "F15",
       "hall": "Tollarps SH",
       "time": "14:00",
@@ -3208,6 +3180,20 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26414_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26414_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "upcoming"
+    },
+    {
+      "team": "P9",
+      "hall": "Hjärups Idrottshall, Hjärup",
+      "time": "14:00",
+      "date": "lör 20",
+      "month": "MARS 2027",
+      "home": "Kortplan Staffanstorp",
+      "away": "H43 Lund",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "upcoming"
     },
@@ -4192,17 +4178,17 @@
       "status": "played"
     },
     {
-      "team": "F15",
-      "hall": "Brinova Arena Karlskrona, B-Hallen",
+      "team": "F14",
+      "hall": "Bollhuset A",
       "time": "16:00",
       "date": "lör 26",
       "month": "SEPTEMBER 2026",
-      "home": "HF Karlskrona Gul",
-      "away": "H43 Lund HF",
-      "score": "35 - 13",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "home": "H43 Lund HF",
+      "away": "Växjö HF",
+      "score": "24 - 20",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
       "status": "played"
     },
     {
@@ -4220,17 +4206,17 @@
       "status": "played"
     },
     {
-      "team": "F14",
-      "hall": "Bollhuset A",
+      "team": "F15",
+      "hall": "Brinova Arena Karlskrona, B-Hallen",
       "time": "16:00",
       "date": "lör 26",
       "month": "SEPTEMBER 2026",
-      "home": "H43 Lund HF",
-      "away": "Växjö HF",
-      "score": "24 - 20",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
+      "home": "HF Karlskrona Gul",
+      "away": "H43 Lund HF",
+      "score": "35 - 13",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
     {
@@ -4416,20 +4402,6 @@
       "status": "played"
     },
     {
-      "team": "P12",
-      "hall": "Bollhuset A",
-      "time": "12:30",
-      "date": "lör 3",
-      "month": "OKTOBER 2026",
-      "home": "H43 Lund HF 1",
-      "away": "Växjö HF 1",
-      "score": "42 - 26",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "P10",
       "hall": "Vipeholmshallen",
       "time": "12:30",
@@ -4441,6 +4413,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "status": "played"
+    },
+    {
+      "team": "P12",
+      "hall": "Bollhuset A",
+      "time": "12:30",
+      "date": "lör 3",
+      "month": "OKTOBER 2026",
+      "home": "H43 Lund HF 1",
+      "away": "Växjö HF 1",
+      "score": "42 - 26",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
       "status": "played"
     },
     {
@@ -5858,20 +5844,6 @@
       "status": "played"
     },
     {
-      "team": "P10",
-      "hall": "Tunahallen",
-      "time": "14:30",
-      "date": "lör 14",
-      "month": "NOVEMBER 2026",
-      "home": "Match",
-      "away": "Kristianstad",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/25982_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "P15",
       "hall": "Hedda Idrottshall, Lund",
       "time": "14:30",
@@ -5883,6 +5855,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26110_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26110_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "P10",
+      "hall": "Tunahallen",
+      "time": "14:30",
+      "date": "lör 14",
+      "month": "NOVEMBER 2026",
+      "home": "Match",
+      "away": "Kristianstad",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/25982_1006_S.webp",
       "status": "played"
     },
     {
@@ -6096,20 +6082,6 @@
       "status": "played"
     },
     {
-      "team": "P9",
-      "hall": "Bollhuset A",
-      "time": "10:00",
-      "date": "lör 21",
-      "month": "NOVEMBER 2026",
-      "home": "H43 Lund",
-      "away": "HK Halmstad",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26172_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "P15",
       "hall": "Eslövshallen A",
       "time": "10:00",
@@ -6121,6 +6093,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26003_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "P9",
+      "hall": "Bollhuset A",
+      "time": "10:00",
+      "date": "lör 21",
+      "month": "NOVEMBER 2026",
+      "home": "H43 Lund",
+      "away": "HK Halmstad",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26172_1006_S.webp",
       "status": "played"
     },
     {
@@ -6236,20 +6222,6 @@
       "status": "played"
     },
     {
-      "team": "Pojkar 19/Herrar J",
-      "hall": "Bollhuset A",
-      "time": "17:00",
-      "date": "lör 21",
-      "month": "NOVEMBER 2026",
-      "home": "H43 Lund HF 2",
-      "away": "HF Karlskrona",
-      "score": "28 - 26",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "HK BLÅ Dam",
       "hall": "Griffel Arena",
       "time": "17:00",
@@ -6261,6 +6233,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26065_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "Pojkar 19/Herrar J",
+      "hall": "Bollhuset A",
+      "time": "17:00",
+      "date": "lör 21",
+      "month": "NOVEMBER 2026",
+      "home": "H43 Lund HF 2",
+      "away": "HF Karlskrona",
+      "score": "28 - 26",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/25952_1006_S.webp",
       "status": "played"
     },
     {
@@ -6362,20 +6348,6 @@
       "status": "played"
     },
     {
-      "team": "P10",
-      "hall": "Henrikdalshallen, Ljunghusen",
-      "time": "13:00",
-      "date": "sön 22",
-      "month": "NOVEMBER 2026",
-      "home": "Ljunghusen + Vinslöv",
-      "away": "Match",
-      "score": "",
-      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "Flickor 19/Damer J",
       "hall": "Ystad Arena A2",
       "time": "13:00",
@@ -6386,6 +6358,20 @@
       "score": "29 - 22",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26048_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26048_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "P10",
+      "hall": "Henrikdalshallen, Ljunghusen",
+      "time": "13:00",
+      "date": "sön 22",
+      "month": "NOVEMBER 2026",
+      "home": "Ljunghusen + Vinslöv",
+      "away": "Match",
+      "score": "",
+      "logo": "https://cdn.sportadmin.se/0/img/shield.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/img/shield.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
@@ -6726,20 +6712,6 @@
       "status": "played"
     },
     {
-      "team": "Flickor 19/Damer J",
-      "hall": "Sånnahallen A",
-      "time": "12:30",
-      "date": "lör 5",
-      "month": "DECEMBER 2026",
-      "home": "Åhus HB",
-      "away": "H43 Lund HF 2",
-      "score": "29 - 31",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "P11",
       "hall": "Teknikhallen C",
       "time": "12:30",
@@ -6750,6 +6722,20 @@
       "score": "",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26230_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26230_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "Flickor 19/Damer J",
+      "hall": "Sånnahallen A",
+      "time": "12:30",
+      "date": "lör 5",
+      "month": "DECEMBER 2026",
+      "home": "Åhus HB",
+      "away": "H43 Lund HF 2",
+      "score": "29 - 31",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26027_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
@@ -7020,20 +7006,6 @@
       "status": "played"
     },
     {
-      "team": "Herrar A",
-      "hall": "Agnebergshallen",
-      "time": "19:30",
-      "date": "fre 11",
-      "month": "DECEMBER 2026",
-      "home": "GF Kroppskultur",
-      "away": "H43 Lund HF",
-      "score": "29 - 24",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26111_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26111_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "Flickor 19/Damer J",
       "hall": "Sparbanken Skåne Arena B",
       "time": "19:30",
@@ -7045,6 +7017,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26032_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "Herrar A",
+      "hall": "Agnebergshallen",
+      "time": "19:30",
+      "date": "fre 11",
+      "month": "DECEMBER 2026",
+      "home": "GF Kroppskultur",
+      "away": "H43 Lund HF",
+      "score": "29 - 24",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26111_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26111_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
     {
@@ -7118,20 +7104,6 @@
       "status": "played"
     },
     {
-      "team": "F12",
-      "hall": "Stapelbäddens IH",
-      "time": "16:00",
-      "date": "lör 12",
-      "month": "DECEMBER 2026",
-      "home": "IFK Malmö HF",
-      "away": "H43 Lund HF 1",
-      "score": "25 - 27",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/25972_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25972_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "P12",
       "hall": "Bollhuset A",
       "time": "16:00",
@@ -7143,6 +7115,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26300_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "F12",
+      "hall": "Stapelbäddens IH",
+      "time": "16:00",
+      "date": "lör 12",
+      "month": "DECEMBER 2026",
+      "home": "IFK Malmö HF",
+      "away": "H43 Lund HF 1",
+      "score": "25 - 27",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/25972_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/25972_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
     {
@@ -7272,20 +7258,6 @@
       "status": "played"
     },
     {
-      "team": "P15",
-      "hall": "Sparbankshallen Vinslöv",
-      "time": "16:15",
-      "date": "sön 13",
-      "month": "DECEMBER 2026",
-      "home": "Vinslövs HK",
-      "away": "H43 Lund HF 2",
-      "score": "27 - 11",
-      "logo": "https://cdn.sportadmin.se/0/clubmark/26017_1006_S.webp",
-      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26017_1006_S.webp",
-      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
-      "status": "played"
-    },
-    {
       "team": "Flickor 19/Damer J",
       "hall": "Sparbanken Skåne Arena B",
       "time": "16:15",
@@ -7296,6 +7268,20 @@
       "score": "30 - 26",
       "logo": "https://cdn.sportadmin.se/0/clubmark/26110_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26110_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "P15",
+      "hall": "Sparbankshallen Vinslöv",
+      "time": "16:15",
+      "date": "sön 13",
+      "month": "DECEMBER 2026",
+      "home": "Vinslövs HK",
+      "away": "H43 Lund HF 2",
+      "score": "27 - 11",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26017_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26017_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     },
@@ -7367,6 +7353,20 @@
       "logo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "awayLogo": "https://cdn.sportadmin.se/0/clubmark/9961_1006_S.webp",
+      "status": "played"
+    },
+    {
+      "team": "HK BLÅ Herr",
+      "hall": "Brinova Arena Karlskrona, A-Hallen A2",
+      "time": "13:00",
+      "date": "lör 19",
+      "month": "DECEMBER 2026",
+      "home": "IFK Karlskrona U",
+      "away": "HK Blå 85 Lund",
+      "score": "30 - 34",
+      "logo": "https://cdn.sportadmin.se/0/clubmark/26316_1006_S.webp",
+      "homeLogo": "https://cdn.sportadmin.se/0/clubmark/26316_1006_S.webp",
+      "awayLogo": "https://cdn.sportadmin.se/0/clubmark/26088_1006_S.webp",
       "status": "played"
     }
   ]
