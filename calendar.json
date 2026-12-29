@@ -4579,6 +4579,25 @@
     "sourceType": "Flerdagsaktivitet"
   },
   {
+    "date": "ons 30",
+    "month": "December",
+    "year": 2026,
+    "isoDate": "2026-12-30",
+    "startTime": "11:50",
+    "endTime": "12:50",
+    "team": "F12",
+    "location": "Victoriastadion 1",
+    "type": "Match",
+    "title": "",
+    "opponent": "Lundaspelen: B-slutspel Final",
+    "homeAway": "borta",
+    "meetingTime": "10:50",
+    "info": "Lundaspelen 2026 Lag 1 - dag 4, B-slutspel Final.\nLänk till spelschemat i Girls 12 Playoff B: https://lundaspelen.cupmanager.net/2026/result/categories/76285793/76285486\nLänk till lagets tidslinje: https://lundaspelen.cupmanager.net/2026,en/result/team/88135040/timeline",
+    "eventId": "17169188",
+    "sourceUrl": "https://h43lund.web.sportadmin.se/kalender/?ID=378661&AID=17169188",
+    "sourceType": "Match"
+  },
+  {
     "date": "tor 31",
     "month": "December",
     "year": 2026,
